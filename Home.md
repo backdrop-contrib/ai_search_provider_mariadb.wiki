@@ -1,3 +1,5 @@
+## AI Search Provider MariaDB
+
 Store AI Search embeddings in MariaDB and search them by similarity. Use this backend when Backdrop’s active database connection uses MariaDB 11.7 or later.
 
 ## Requirements and setup
